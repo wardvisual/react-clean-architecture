@@ -6,7 +6,7 @@
   "scripts": {
     "preinstall": "cd ../core && npm install",
     "prestart": "cd ../core && npm run build",
-    "start": "react-scripts-ts start"
+    "start": "node init && react-scripts-ts start"
   },
   "dependencies": {
     "core": "file:../core",
